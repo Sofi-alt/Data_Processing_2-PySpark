@@ -1,4 +1,5 @@
 # Truth or Deception: A Scalable Approach to Fake News Detection with Ethical AI
+Author of notebooks 1&2: Sofiia Karnaukhova 
 
 This project explores the detection of fake news using **machine learning models based solely on textual content** (titles and article body). We use PySpark pipelines and multiple classification algorithms to build scalable and explainable models for misinformation detection.
 
@@ -12,7 +13,7 @@ Project/
 &emsp;└──WELFake_Dataset.csv  
 ├── Notebook 1 - Fake News Datasets Preprocessing and Exploratory Analysis.ipynb # Cleaning, lemmatization, TF-IDF vectorization  
 ├── Notebook 2 - Fake News Classification Models.ipynb # Training and evaluating classification models  
-├── Notebook 3 - Sentiment Analysis.ipynb # Extracting sentiment-based features using TextBlob  
+├── Notebook 3 - Sentiment Analysis.ipynb # Extracting sentiment-based features using TextBlob  (not included in this repository)
 └── README.md # Project overview and execution guide
 ```
 
@@ -54,7 +55,7 @@ Our project aims to develop and compare multiple machine learning models to accu
     - Evaluates performance: recall, precision, accuracy, F1
     
     
-3. **Notebook 3 – Sentiment Analysis**
+3. **Notebook 3 – Sentiment Analysis** (not included) 
     - Uses TextBlob to extract polarity and subjectivity features
     - Enriches dataset with emotional tone as an additional feature
     - Re-runs model evaluation using sentiment-enhanced inputs
@@ -70,7 +71,7 @@ Our project aims to develop and compare multiple machine learning models to accu
 ## License
 
 Copyright (c) 2025 
-Team FNF – Fight Fake News (Sofiia Karnaukhova, Tim Gotschim, Felix Gehmair, Marcel Tobler)
+Team FNF – Fight Fake News 
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to use, copy, modify, merge, publish, and distribute the Software for **educational and non-commercial purposes**, subject to the following conditions:
 
